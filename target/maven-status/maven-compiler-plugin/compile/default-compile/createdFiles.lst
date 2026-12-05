@@ -1,0 +1,13 @@
+com\booktracker\util\ConfigLoader.class
+com\booktracker\service\BookJsonParser.class
+com\booktracker\dao\BookshelfDAO.class
+com\booktracker\util\DBUtil.class
+com\booktracker\controller\DashboardServlet.class
+com\booktracker\controller\ReadingMemoServlet.class
+com\booktracker\model\ReadingMemoDTO.class
+com\booktracker\controller\BookshelfServlet.class
+com\booktracker\service\KakaoBookApiService.class
+com\booktracker\model\BookDTO.class
+com\booktracker\model\BookshelfDTO.class
+com\booktracker\controller\BookSearchServlet.class
+com\booktracker\dao\ReadingMemoDAO.class

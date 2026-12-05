@@ -1,0 +1,13 @@
+C:\workspace\jsp\BookTracker\src\main\java\com\booktracker\controller\BookSearchServlet.java
+C:\workspace\jsp\BookTracker\src\main\java\com\booktracker\controller\BookshelfServlet.java
+C:\workspace\jsp\BookTracker\src\main\java\com\booktracker\controller\DashboardServlet.java
+C:\workspace\jsp\BookTracker\src\main\java\com\booktracker\controller\ReadingMemoServlet.java
+C:\workspace\jsp\BookTracker\src\main\java\com\booktracker\dao\BookshelfDAO.java
+C:\workspace\jsp\BookTracker\src\main\java\com\booktracker\dao\ReadingMemoDAO.java
+C:\workspace\jsp\BookTracker\src\main\java\com\booktracker\model\BookDTO.java
+C:\workspace\jsp\BookTracker\src\main\java\com\booktracker\model\BookshelfDTO.java
+C:\workspace\jsp\BookTracker\src\main\java\com\booktracker\model\ReadingMemoDTO.java
+C:\workspace\jsp\BookTracker\src\main\java\com\booktracker\service\BookJsonParser.java
+C:\workspace\jsp\BookTracker\src\main\java\com\booktracker\service\KakaoBookApiService.java
+C:\workspace\jsp\BookTracker\src\main\java\com\booktracker\util\ConfigLoader.java
+C:\workspace\jsp\BookTracker\src\main\java\com\booktracker\util\DBUtil.java
